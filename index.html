@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulse</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>          
+    <div class="app"> 
+
+        <header>
+            <h1>Pulse</h1>
+            <p>Consistency is the pulse of progress.</p>
+        </header>
+
+        <main>
+
+            <section id="focus-page" class="page active-page">
+
+            <section class="streak-card">
+                <h3> 0 day Streak</h3>
+                <p>Your journey begins today.</p>
+            </section>
+
+            <section class="timer-card">
+
+                <div class="timer-modes">
+                    <button id="focus-btn" class="active">Focus</button>
+                    <button id="short-btn">Short Break</button>
+                    <button id="long-btn">Long Break</button>
+                    <button id="deep-btn">Deep Work</button>
+                </div>
+
+                <div class="timer-circle">
+                    <p id="timer-label">Focus Session</p>
+                    <h2 id="timer">25:00</h2>
+                </div>
+
+                <div class="timer-controls">
+                    <button id="start-btn">Start Focus </button>
+                    <button id="reset-btn">Reset</button>
+                </div>
+
+            </section> 
+
+            <section class="activity-card">
+
+                <label for="activity">Current Activity</label>
+
+                <select id="activity">
+                    <option> Programming </option>
+                    <option> Coding </option>
+                    <option> Reading </option>
+                    <option> Fitness </option>
+                </select>
+
+            </section>
+                
+            <section class="stats">
+
+                <div class="stat-card">
+                    <p>Time Today</p>
+                    <h2 id="total-time">0h 0m</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Mastery</p>
+                    <h2 id="level">Level 0</h2>
+                    <p>Aspirant</p>
+                </div>
+
+            </section>
+
+            <section id="habits-page" class="page">
+                <h2>Your Habits</h2>
+                <p>Build consistency every day.</p>
+            </section>
+
+            <section id="schedule-page" class="page">
+                <h2>Schedule</h2>
+                <p>Plan your focus sessions.</p>
+            </section>
+
+            <section id="stats-page" class="page">
+                <h2>Statistics</h2>
+                <p>Track your productivity.</p>
+            </section>
+
+            <section id="journey-page" class="page">
+                <h2>Mastery Journey</h2>
+                <p>Become the best version of yourself.</p>
+            </section>
+        </main>
+
+        <nav class="bottom-nav">
+            <button class="active" data-page="focus">Focus</button>
+            <button data-page="habits">Habits</button>
+            <button data-page="schedule">Schedule</button>
+            <button data-page="stats">Stats</button>
+            <button data-page="journey">Journey</button>
+            
+        </nav>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
